@@ -1,0 +1,10 @@
+# Frog Detection Dataset Configuration
+# Used by Ultralytics YOLOv8 for training
+
+path: data  # dataset root dir (relative to this file)
+train: images  # train images (relative to path)
+val: images    # val images (relative to path) - split handled in train.py
+
+# Classes
+names:
+  0: frog
